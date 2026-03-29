@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.venv/
+venv/
+env/
+
+# FastAPI uploads
+backend/uploads/
+
+# Models (كبيرة غالبًا)
+backend/models/*.pth
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Misc
+*.tmp
